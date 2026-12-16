@@ -1,139 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 540">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500">
   <defs>
-    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffd6c4"/>
-      <stop offset="1" stop-color="#f5b7a3"/>
-    </linearGradient>
-    <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#fbefea"/>
-    </linearGradient>
-    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#dba37d"/>
-      <stop offset="1" stop-color="#c98b65"/>
-    </linearGradient>
-    <filter id="sh" x="-30%" y="-30%" width="160%" height="180%">
-      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#3d1a36" flood-opacity=".16"/>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#3d1a36" flood-opacity=".14"/>
     </filter>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#3d1a36" opacity=".22"/>
+    </pattern>
+    <clipPath id="win"><rect x="40" y="88" width="440" height="320" rx="14"/></clipPath>
   </defs>
 
-  <!-- chão -->
-  <ellipse cx="300" cy="510" rx="300" ry="28" fill="#f3cfc3"/>
-  <ellipse cx="300" cy="512" rx="270" ry="10" fill="#3d1a36" opacity=".08"/>
+  <!-- fundo -->
+  <rect x="60" y="40" width="520" height="440" rx="24" fill="#ece5e0"/>
+  <rect x="14" y="20" width="130" height="84" fill="url(#dots)"/>
 
-  <!-- janela em arco, luz vindo da esquerda -->
-  <path d="M110 402V220a190 190 0 0 1 380 0v182z" fill="url(#win)"/>
-  <circle cx="225" cy="165" r="72" fill="#fff4ec" opacity=".75"/>
-  <ellipse cx="370" cy="118" rx="46" ry="11" fill="#fff" opacity=".35"/>
-  <ellipse cx="410" cy="140" rx="30" ry="8" fill="#fff" opacity=".3"/>
-  <path d="M130 402V222a170 170 0 0 1 340 0v180M300 52v350M130 256h340" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
+  <!-- painel principal: agenda da semana -->
+  <g filter="url(#sh)"><rect x="40" y="88" width="440" height="320" rx="14" fill="#fff"/></g>
+  <g clip-path="url(#win)"><rect x="40" y="88" width="64" height="320" fill="#3d1a36"/></g>
+  <rect x="56" y="106" width="32" height="32" rx="8" fill="#b84d33"/>
+  <rect x="62" y="164" width="20" height="20" rx="6" fill="#fff" opacity=".9"/>
+  <rect x="62" y="200" width="20" height="20" rx="6" fill="#fff" opacity=".18"/>
+  <rect x="62" y="236" width="20" height="20" rx="6" fill="#fff" opacity=".18"/>
+  <rect x="62" y="272" width="20" height="20" rx="6" fill="#fff" opacity=".18"/>
 
-  <!-- mesa -->
-  <rect x="56" y="430" width="18" height="70" fill="#a86f4f"/>
-  <rect x="526" y="430" width="18" height="70" fill="#a86f4f"/>
-  <rect x="36" y="418" width="528" height="16" fill="#a86f4f"/>
-  <rect x="20" y="402" width="560" height="18" rx="4" fill="url(#wood)"/>
-  <rect x="20" y="402" width="560" height="4" rx="2" fill="#ebbd98"/>
+  <rect x="128" y="112" width="124" height="12" rx="6" fill="#3d1a36"/>
+  <rect x="128" y="133" width="82" height="8" rx="4" fill="#e3dcd7"/>
+  <rect x="392" y="110" width="64" height="26" rx="7" fill="#b84d33"/>
+  <rect x="404" y="120" width="40" height="6" rx="3" fill="#fff" opacity=".85"/>
+  <path d="M128 158h328" stroke="#eee8e4" stroke-width="1.5"/>
 
-  <!-- planta -->
-  <g fill="#6f9a74">
-    <ellipse cx="60" cy="318" rx="12" ry="34" transform="rotate(-28 60 318)"/>
-    <ellipse cx="94" cy="312" rx="12" ry="36" transform="rotate(26 94 312)"/>
+  <g fill="#d9d0ca">
+    <rect x="128" y="170" width="26" height="7" rx="3.5"/>
+    <rect x="195" y="170" width="26" height="7" rx="3.5"/>
+    <rect x="262" y="170" width="26" height="7" rx="3.5"/>
+    <rect x="329" y="170" width="26" height="7" rx="3.5"/>
+    <rect x="396" y="170" width="26" height="7" rx="3.5"/>
   </g>
-  <g fill="#8fb891">
-    <ellipse cx="76" cy="298" rx="11" ry="42"/>
-    <ellipse cx="46" cy="340" rx="9" ry="22" transform="rotate(-62 46 340)"/>
-    <ellipse cx="108" cy="342" rx="8" ry="20" transform="rotate(60 108 342)"/>
+  <g fill="#f7f4f1">
+    <rect x="128" y="186" width="58" height="206" rx="6"/>
+    <rect x="195" y="186" width="58" height="206" rx="6"/>
+    <rect x="262" y="186" width="58" height="206" rx="6"/>
+    <rect x="329" y="186" width="58" height="206" rx="6"/>
+    <rect x="396" y="186" width="58" height="206" rx="6"/>
   </g>
-  <ellipse cx="78" cy="404" rx="30" ry="3.5" fill="#3d1a36" opacity=".15"/>
-  <path d="M50 350h54l-8 52H58z" fill="#3d1a36"/>
-  <path d="M86 358h18l-8 44H82z" fill="#2a1226" opacity=".55"/>
-  <rect x="48" y="348" width="58" height="9" rx="3" fill="#5a2a50"/>
 
-  <!-- notebook com agenda -->
-  <ellipse cx="270" cy="405" rx="172" ry="5" fill="#3d1a36" opacity=".14"/>
-  <g filter="url(#sh)">
-    <rect x="138" y="222" width="260" height="170" rx="12" fill="#3d1a36"/>
+  <!-- compromissos -->
+  <rect x="132" y="194" width="50" height="46" rx="5" fill="#3d1a36"/>
+  <rect x="132" y="248" width="50" height="30" rx="5" fill="#eadde6"/>
+  <rect x="132" y="318" width="50" height="54" rx="5" fill="#b84d33"/>
+  <rect x="199" y="210" width="50" height="58" rx="5" fill="#f6dcd3"/>
+  <rect x="199" y="280" width="50" height="42" rx="5" fill="#3d1a36"/>
+  <rect x="266" y="194" width="50" height="30" rx="5" fill="#b84d33"/>
+  <rect x="266" y="232" width="50" height="58" rx="5" fill="#6b3d60"/>
+  <rect x="266" y="336" width="50" height="44" rx="5" fill="#eadde6"/>
+  <rect x="333" y="218" width="50" height="46" rx="5" fill="#3d1a36"/>
+  <rect x="333" y="304" width="50" height="58" rx="5" fill="#f6dcd3"/>
+  <rect x="400" y="194" width="50" height="36" rx="5" fill="#eadde6"/>
+  <rect x="400" y="240" width="50" height="46" rx="5" fill="#b84d33"/>
+  <rect x="400" y="344" width="50" height="40" rx="5" fill="#3d1a36"/>
+  <g fill="#fff" opacity=".75">
+    <rect x="139" y="202" width="30" height="5" rx="2.5"/>
+    <rect x="139" y="326" width="30" height="5" rx="2.5"/>
+    <rect x="206" y="288" width="30" height="5" rx="2.5"/>
+    <rect x="273" y="202" width="30" height="5" rx="2.5"/>
+    <rect x="273" y="240" width="30" height="5" rx="2.5"/>
+    <rect x="340" y="226" width="30" height="5" rx="2.5"/>
+    <rect x="407" y="248" width="30" height="5" rx="2.5"/>
+    <rect x="407" y="352" width="30" height="5" rx="2.5"/>
   </g>
-  <rect x="150" y="234" width="236" height="146" rx="4" fill="url(#scr)"/>
-  <path d="M150 238a4 4 0 0 1 4-4h228a4 4 0 0 1 4 4v22H150z" fill="#f9e3dc"/>
-  <circle cx="164" cy="247" r="3.5" fill="#d9573b"/>
-  <circle cx="176" cy="247" r="3.5" fill="#f2b632"/>
-  <circle cx="188" cy="247" r="3.5" fill="#c9b3bd"/>
-  <rect x="300" y="243" width="74" height="8" rx="4" fill="#ecd3ca"/>
-  <g fill="#f3e7e3">
-    <rect x="160" y="270" width="40" height="20" rx="5"/>
-    <rect x="252" y="270" width="40" height="20" rx="5"/>
-    <rect x="298" y="270" width="40" height="20" rx="5"/>
-    <rect x="160" y="298" width="40" height="20" rx="5"/>
-    <rect x="206" y="298" width="40" height="20" rx="5"/>
-    <rect x="252" y="298" width="40" height="20" rx="5"/>
-    <rect x="344" y="298" width="40" height="20" rx="5"/>
-    <rect x="206" y="326" width="40" height="20" rx="5"/>
-    <rect x="298" y="326" width="40" height="20" rx="5"/>
-    <rect x="344" y="326" width="40" height="20" rx="5"/>
-    <rect x="160" y="354" width="40" height="20" rx="5"/>
-    <rect x="252" y="354" width="40" height="20" rx="5"/>
-    <rect x="298" y="354" width="40" height="20" rx="5"/>
+  <g fill="#3d1a36" opacity=".35">
+    <rect x="139" y="256" width="30" height="5" rx="2.5"/>
+    <rect x="206" y="218" width="30" height="5" rx="2.5"/>
+    <rect x="273" y="344" width="30" height="5" rx="2.5"/>
+    <rect x="340" y="312" width="30" height="5" rx="2.5"/>
+    <rect x="407" y="202" width="30" height="5" rx="2.5"/>
   </g>
-  <rect x="206" y="270" width="40" height="20" rx="5" fill="#d9573b"/>
-  <rect x="344" y="270" width="40" height="20" rx="5" fill="#f2b632"/>
-  <rect x="298" y="298" width="40" height="20" rx="5" fill="#9b5a8c"/>
-  <rect x="160" y="326" width="40" height="20" rx="5" fill="#f2b632"/>
-  <rect x="252" y="326" width="40" height="20" rx="5" fill="#d9573b"/>
-  <rect x="206" y="354" width="40" height="20" rx="5" fill="#9b5a8c"/>
-  <rect x="344" y="354" width="40" height="20" rx="5" fill="#d9573b"/>
-  <path d="M124 390h288l20 10H104z" fill="#e2d6da"/>
-  <rect x="104" y="399" width="328" height="5" rx="2.5" fill="#bfaeb6"/>
-  <rect x="248" y="391" width="40" height="3" rx="1.5" fill="#c9b8c0"/>
 
-  <!-- celular com conversas respondidas -->
-  <ellipse cx="476" cy="404" rx="40" ry="3.5" fill="#3d1a36" opacity=".15"/>
-  <path d="M452 402l8-24h32l8 24z" fill="#bfaeb6"/>
-  <g filter="url(#sh)">
-    <rect x="440" y="266" width="72" height="126" rx="12" fill="#2a1226"/>
-  </g>
-  <rect x="446" y="276" width="60" height="106" rx="6" fill="#fff"/>
-  <rect x="451" y="284" width="36" height="12" rx="6" fill="#f1e4e0"/>
-  <rect x="465" y="302" width="36" height="12" rx="6" fill="#d9573b"/>
-  <rect x="451" y="320" width="30" height="12" rx="6" fill="#f1e4e0"/>
-  <rect x="459" y="338" width="42" height="12" rx="6" fill="#d9573b"/>
-  <rect x="451" y="356" width="28" height="12" rx="6" fill="#f1e4e0"/>
-  <circle cx="458" cy="362" r="2" fill="#c9b3bd"/>
-  <circle cx="465" cy="362" r="2" fill="#c9b3bd"/>
-  <circle cx="472" cy="362" r="2" fill="#c9b3bd"/>
+  <!-- mensagem respondida -->
+  <g filter="url(#sh)"><rect x="330" y="44" width="250" height="64" rx="14" fill="#fff"/></g>
+  <circle cx="362" cy="76" r="18" fill="#3d1a36"/>
+  <path d="M354 76l5.5 5.5 10-11" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="392" y="64" width="120" height="9" rx="4.5" fill="#3d1a36" opacity=".85"/>
+  <rect x="392" y="80" width="86" height="7" rx="3.5" fill="#e3dcd7"/>
+  <rect x="532" y="65" width="30" height="7" rx="3.5" fill="#e3dcd7"/>
 
-  <!-- caneca -->
-  <ellipse cx="546" cy="404" rx="28" ry="3" fill="#3d1a36" opacity=".15"/>
-  <path d="M562 372h5a9 9 0 0 1 0 18h-5" fill="none" stroke="#b8452c" stroke-width="5"/>
-  <path d="M524 362h38v30a10 10 0 0 1-10 10h-18a10 10 0 0 1-10-10z" fill="#d9573b"/>
-  <path d="M548 362h14v30a10 10 0 0 1-10 10h-4z" fill="#b8452c"/>
-  <rect x="523" y="359" width="40" height="5" rx="2.5" fill="#ec8268"/>
-  <path d="M536 348c-6-8 6-12 0-22M550 348c-6-8 6-12 0-22" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+  <!-- horas do mês -->
+  <g filter="url(#sh)"><rect x="392" y="236" width="184" height="204" rx="14" fill="#fff"/></g>
+  <rect x="412" y="258" width="72" height="8" rx="4" fill="#d9d0ca"/>
+  <circle cx="484" cy="340" r="46" fill="none" stroke="#efe9e4" stroke-width="14"/>
+  <circle cx="484" cy="340" r="46" fill="none" stroke="#3d1a36" stroke-width="14" stroke-linecap="round" stroke-dasharray="205 289" transform="rotate(-90 484 340)"/>
+  <rect x="467" y="330" width="34" height="11" rx="5.5" fill="#3d1a36"/>
+  <rect x="472" y="347" width="24" height="6" rx="3" fill="#d9d0ca"/>
+  <rect x="412" y="410" width="8" height="8" rx="2" fill="#3d1a36"/>
+  <rect x="426" y="411" width="40" height="6" rx="3" fill="#e3dcd7"/>
+  <rect x="486" y="410" width="8" height="8" rx="2" fill="#e3dcd7"/>
+  <rect x="500" y="411" width="34" height="6" rx="3" fill="#e3dcd7"/>
 
-  <!-- lista de tarefas -->
-  <g filter="url(#sh)">
-    <rect x="34" y="118" width="166" height="98" rx="16" fill="#fff"/>
-  </g>
-  <rect x="52" y="136" width="16" height="16" rx="5" fill="#d9573b"/>
-  <path d="M56 144l3 3 6-6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="78" y="140" width="98" height="8" rx="4" fill="#ecdad3"/>
-  <rect x="52" y="160" width="16" height="16" rx="5" fill="#d9573b"/>
-  <path d="M56 168l3 3 6-6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="78" y="164" width="80" height="8" rx="4" fill="#ecdad3"/>
-  <rect x="53" y="185" width="14" height="14" rx="4.5" fill="none" stroke="#d8c6cd" stroke-width="2"/>
-  <rect x="78" y="188" width="90" height="8" rx="4" fill="#ecdad3"/>
-
-  <!-- aviso de mensagem respondida -->
-  <g filter="url(#sh)">
-    <rect x="388" y="92" width="180" height="58" rx="29" fill="#fff"/>
-  </g>
-  <circle cx="418" cy="121" r="17" fill="#f2b632"/>
-  <path d="M410 121l5 5 10-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="446" y="109" width="98" height="9" rx="4.5" fill="#3d1a36" opacity=".85"/>
-  <rect x="446" y="125" width="72" height="8" rx="4" fill="#ecdad3"/>
-
-  <!-- brilhos -->
-  <path d="M262 74c1.5 6 2.5 7 8 8-5.5 1-6.5 2-8 8-1.5-6-2.5-7-8-8 5.5-1 6.5-2 8-8z" fill="#fff"/>
-  <path d="M540 190c1 4.5 2 5.5 6 6-4 .5-5 1.5-6 6-1-4.5-2-5.5-6-6 4-.5 5-1.5 6-6z" fill="#fff"/>
+  <!-- tarefas concluídas -->
+  <g filter="url(#sh)"><rect x="14" y="360" width="210" height="116" rx="14" fill="#fff"/></g>
+  <rect x="32" y="380" width="18" height="18" rx="5" fill="#b84d33"/>
+  <path d="M36.5 389l3.2 3.2 6-6.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="62" y="385" width="120" height="8" rx="4" fill="#e3dcd7"/>
+  <rect x="32" y="408" width="18" height="18" rx="5" fill="#b84d33"/>
+  <path d="M36.5 417l3.2 3.2 6-6.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="62" y="413" width="94" height="8" rx="4" fill="#e3dcd7"/>
+  <rect x="33" y="437" width="16" height="16" rx="4.5" fill="none" stroke="#d9d0ca" stroke-width="2"/>
+  <rect x="62" y="441" width="106" height="8" rx="4" fill="#3d1a36" opacity=".8"/>
 </svg>

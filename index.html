@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Remote Studio by Raquel | Assistente virtual</title>
-<meta name="description" content="Assistente virtual para infoprodutores e pequenos negócios: gestão de agenda, atendimento no WhatsApp, e-mails, planilhas e processos. Atendimento em português, inglês e tagalo.">
-<meta name="theme-color" content="#f9e3dc">
+<title>Remote Studio | Assistência virtual</title>
+<meta name="description" content="Assistência virtual para infoprodutores e pequenas empresas: gestão de agenda, atendimento no WhatsApp, e-mails, planilhas e processos. Atendimento em português, inglês e tagalo.">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Remote Studio by Raquel | Assistente virtual">
-<meta property="og:description" content="Você cria e vende. Eu cuido dos bastidores: agenda, atendimento no WhatsApp e a operação do dia a dia.">
+<meta property="og:title" content="Remote Studio | Assistência virtual">
+<meta property="og:description" content="Você cria e vende. O Remote Studio cuida dos bastidores: agenda, atendimento no WhatsApp e a operação do dia a dia.">
 <!-- Quando o domínio estiver pronto, descomente e troque SEU-DOMINIO:
 <link rel="canonical" href="https://SEU-DOMINIO/">
 <link rel="alternate" hreflang="pt-BR" href="https://SEU-DOMINIO/">
@@ -19,14 +19,14 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Outfit:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap">
 <link rel="stylesheet" href="assets/style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  "name": "Remote Studio by Raquel",
-  "description": "Assistente virtual para infoprodutores e pequenos negócios: agenda, atendimento no WhatsApp, e-mails, planilhas e processos.",
+  "name": "Remote Studio",
+  "description": "Assistência virtual para infoprodutores e pequenas empresas: agenda, atendimento no WhatsApp, e-mails, planilhas e processos.",
   "areaServed": ["BR", "US", "CA", "PT"],
   "availableLanguage": ["Portuguese", "English", "Tagalog"],
   "openingHours": "Mo-Fr 09:00-18:00",
@@ -34,7 +34,7 @@
 }
 </script>
 </head>
-<body data-wa="Olá, Raquel! Vim pelo site e quero saber mais sobre os seus serviços.">
+<body data-wa="Olá, Raquel! Vim pelo site e quero saber mais sobre os serviços do Remote Studio.">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></symbol>
   <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
@@ -46,9 +46,9 @@
 
 <header class="top">
   <div class="bar">
-    <!-- Quando chegar o logo original, troque o texto abaixo por:
-         <img src="assets/logo.svg" alt="Remote Studio by Raquel" width="190" height="40"> -->
-    <a class="brand" href="#inicio"><span>Remote Studio</span><small>by Raquel</small></a>
+    <!-- O "RS" é provisório. Quando chegar o logo original, troque o <a class="brand"> inteiro por:
+         <a class="brand" href="#inicio"><img src="assets/logo.svg" alt="Remote Studio" width="190" height="40"></a> -->
+    <a class="brand" href="#inicio"><img class="mark" src="assets/favicon.svg" alt="" width="34" height="34"><span class="word">Remote Studio</span></a>
     <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
       <svg class="ico"><use href="#i-menu"/></svg>Menu
     </button>
@@ -59,7 +59,7 @@
       <a href="#sobre">Sobre</a>
       <a href="#duvidas">Dúvidas</a>
       <a class="lang" href="en/index.html" hreflang="en" lang="en" title="English version">EN</a>
-      <a class="btn primary sm" href="#contato" data-wa>Fale comigo</a>
+      <a class="btn primary sm" href="#contato" data-wa="Olá, Raquel! Vim pelo site e gostaria de receber uma proposta do Remote Studio.">Solicitar proposta</a>
     </nav>
   </div>
 </header>
@@ -68,30 +68,37 @@
 
   <section class="band hero" id="inicio">
     <div class="wrap">
-      <div>
-        <p class="kicker">Assistente virtual para infoprodutores e pequenos negócios</p>
-        <h1>Você cria e vende. Eu cuido dos bastidores.</h1>
-        <p class="lead">Organizo a sua agenda, atendo os seus clientes no WhatsApp e cuido da operação do dia a dia, para você não perder cliente por desorganização.</p>
-        <div class="actions">
-          <a class="btn primary" href="#contato" data-wa><svg class="ico"><use href="#i-chat"/></svg>Chamar no WhatsApp</a>
-          <a class="btn ghost" href="#contato" data-cal><svg class="ico"><use href="#i-cal"/></svg>Agendar uma conversa</a>
+      <div class="hero-grid">
+        <div>
+          <p class="kicker">Assistência virtual para infoprodutores e pequenas empresas</p>
+          <h1>Você cria e vende. O Remote Studio cuida dos bastidores.</h1>
+          <p class="lead">Gestão de agenda, atendimento no WhatsApp e a operação do dia a dia, com processo definido e horas registradas, para você não perder cliente por desorganização.</p>
+          <div class="actions">
+            <a class="btn primary" href="#contato" data-wa><svg class="ico"><use href="#i-chat"/></svg>Chamar no WhatsApp</a>
+            <a class="btn ghost" href="#contato" data-cal><svg class="ico"><use href="#i-cal"/></svg>Agendar uma conversa</a>
+          </div>
         </div>
-        <ul class="facts">
-          <li>17 anos de experiência administrativa</li>
-          <li>Português, inglês e tagalo</li>
-          <li>Clientes no Brasil e no exterior</li>
-        </ul>
+        <div class="art">
+          <img src="assets/hero.svg" width="600" height="500" alt="Ilustração de um painel de trabalho: agenda da semana organizada, controle das horas do mês, lista de tarefas concluídas e uma mensagem respondida.">
+        </div>
       </div>
-      <div class="art">
-        <img src="assets/hero.svg" width="600" height="540" alt="Ilustração de uma mesa de trabalho organizada: notebook com a agenda da semana, celular com conversas respondidas e uma lista de tarefas concluídas.">
-      </div>
+      <ul class="kpis">
+        <li><strong>17 anos</strong><span>de experiência administrativa</span></li>
+        <li><strong>3 idiomas</strong><span>português, inglês e tagalo</span></li>
+        <li><strong>4 países</strong><span>Brasil, Estados Unidos, Canadá e Portugal</span></li>
+        <li><strong>1 dia útil</strong><span>de prazo de retorno nas tarefas de rotina</span></li>
+      </ul>
     </div>
   </section>
 
   <section class="band who" aria-labelledby="quem">
     <div class="wrap">
-      <h2 id="quem">Para quem eu trabalho</h2>
-      <ul class="chips">
+      <div>
+        <p class="kicker">Clientes</p>
+        <h2 id="quem">Perfis atendidos</h2>
+        <p>Atendimento a clientes no Brasil, nos Estados Unidos, no Canadá e em Portugal.</p>
+      </div>
+      <ul class="segs">
         <li>Empresários e donos de pequenas empresas</li>
         <li>Executivos e altos cargos</li>
         <li>Coaches e mentores</li>
@@ -99,15 +106,15 @@
         <li>Profissionais da saúde que vendem cursos</li>
         <li>Especialistas em concursos</li>
       </ul>
-      <p>Atendo clientes no Brasil, nos Estados Unidos, no Canadá e em Portugal.</p>
     </div>
   </section>
 
   <section class="band" id="problemas">
     <div class="wrap split">
       <div>
-        <h2>Se a sua rotina anda assim, eu posso ajudar</h2>
-        <p class="lead">São os motivos mais comuns para alguém contratar uma assistente virtual. E todos têm solução.</p>
+        <p class="kicker">Desafios</p>
+        <h2>Os problemas que uma assistente virtual resolve</h2>
+        <p class="lead">São os motivos mais comuns para contratar uma assistente virtual. E todos têm solução.</p>
         <a class="btn primary" href="#contato" data-wa="Olá, Raquel! Vim pelo site e quero organizar a minha rotina."><svg class="ico"><use href="#i-chat"/></svg>Quero organizar minha rotina</a>
       </div>
       <ul class="probs">
@@ -127,8 +134,9 @@
   <section class="band dark" id="servicos">
     <div class="wrap">
       <div class="head">
-        <h2>Como eu posso ajudar no seu dia a dia</h2>
-        <p class="lead">Meu foco são as tarefas administrativas: tudo o que mantém o seu negócio funcionando, mas não precisa ser feito por você.</p>
+        <p class="kicker">Serviços</p>
+        <h2>Suporte administrativo completo para o seu negócio</h2>
+        <p class="lead">O foco são as tarefas administrativas: tudo o que mantém o seu negócio funcionando, mas não precisa ser feito por você.</p>
       </div>
       <div class="svc">
         <article>
@@ -165,7 +173,7 @@
         </article>
       </div>
       <div class="tools">
-        <p>Ferramentas que uso no dia a dia:</p>
+        <p>Ferramentas utilizadas:</p>
         <ul>
           <li>Google Workspace (Gmail, Agenda, Drive)</li>
           <li>Outlook e Microsoft 365</li>
@@ -181,8 +189,9 @@
   <section class="band" id="pacotes">
     <div class="wrap">
       <div class="head">
+        <p class="kicker">Pacotes</p>
         <h2>Pacotes mensais de horas</h2>
-        <p class="lead">Você reserva uma parte do meu mês para o seu negócio e usa as horas conforme a demanda, com tudo registrado. Todos os pacotes incluem os serviços acima.</p>
+        <p class="lead">Você reserva uma capacidade mensal de horas para o seu negócio e usa conforme a demanda, com tudo registrado. Todos os pacotes incluem os serviços acima.</p>
       </div>
       <div class="plans">
         <article class="plan">
@@ -227,28 +236,29 @@
         <p>Um projeto pontual, sem mensalidade, para colocar a casa em ordem: arquivos, planilhas e processos organizados de uma vez.</p>
         <a class="btn primary" href="#contato" data-wa="Olá, Raquel! Vim pelo site e quero saber o valor do Sprint de Organização (10h).">Quero saber o valor</a>
       </article>
-      <p class="note">Os valores de cada pacote são enviados na nossa conversa inicial.</p>
+      <p class="note">Os valores de cada pacote são enviados na conversa inicial.</p>
     </div>
   </section>
 
   <section class="band soft" id="como-funciona">
     <div class="wrap">
       <div class="head">
+        <p class="kicker">Processo</p>
         <h2>Como funciona na prática</h2>
         <p class="lead">Combinados claros desde o primeiro dia, para você saber exatamente onde estão as suas horas.</p>
       </div>
       <ol class="steps">
         <li>
           <h3>Conversa inicial</h3>
-          <p>Você me chama no WhatsApp ou agenda uma conversa. Eu entendo a sua rotina e indico o pacote certo.</p>
+          <p>Você chama no WhatsApp ou agenda uma conversa, apresenta a sua rotina e recebe a indicação do pacote certo.</p>
         </li>
         <li>
           <h3>Contrato e acessos</h3>
-          <p>Assinamos o contrato com cláusula de confidencialidade, e você me libera só os acessos necessários.</p>
+          <p>O contrato é assinado com cláusula de confidencialidade, e você libera apenas os acessos necessários.</p>
         </li>
         <li>
           <h3>Pedidos por um canal só</h3>
-          <p>Você manda as tarefas por WhatsApp, e-mail ou planilha, e eu organizo a fila por prioridade.</p>
+          <p>Você envia as tarefas por WhatsApp, e-mail ou planilha, e elas entram numa fila por prioridade.</p>
         </li>
         <li>
           <h3>Relatório de horas</h3>
@@ -269,18 +279,14 @@
   <section class="band" id="sobre">
     <div class="wrap about">
       <!-- Quando chegarem as fotos, troque o <span> por:
-           <img src="assets/raquel.jpg" alt="Raquel, do Remote Studio, trabalhando no notebook" width="800" height="1000"> -->
+           <img src="assets/raquel.jpg" alt="Raquel, fundadora do Remote Studio, trabalhando no notebook" width="800" height="1000"> -->
       <div class="portrait"><span aria-hidden="true">R</span></div>
       <div>
-        <h2>Prazer, eu sou a Raquel</h2>
-        <p>Comecei a trabalhar aos 15 anos, como jovem aprendiz na área administrativa, e de lá para cá são 17 anos de experiência em segmentos bem diferentes.</p>
-        <p>Como recepcionista de hotel, aprendi a atender bem, organizar muitas demandas ao mesmo tempo e resolver urgências. Como auxiliar administrativa em um escritório de contabilidade, cuidei de documentos, prazos e detalhes. Hoje sou tecnóloga em Comércio Exterior e atuo como analista da área, acompanhando processos, prazos e a comunicação entre todos os envolvidos em cada operação.</p>
-        <p>É essa bagagem que eu levo para o Remote Studio. Comigo, você não contrata uma estrutura: contrata uma pessoa experiente, focada no seu negócio e responsável pelos bastidores dele, com um atendimento que tem cuidado e personalidade.</p>
-        <ul class="stats">
-          <li><strong>17 anos</strong><span>na área administrativa</span></li>
-          <li><strong>3 idiomas</strong><span>português, inglês e tagalo</span></li>
-          <li><strong>Tecnóloga</strong><span>em Comércio Exterior</span></li>
-        </ul>
+        <p class="kicker">Quem está à frente</p>
+        <h2>Raquel, fundadora do Remote Studio</h2>
+        <p>Raquel começou a trabalhar aos 15 anos, como jovem aprendiz na área administrativa. De lá para cá, são 17 anos de experiência em segmentos bem diferentes.</p>
+        <p>Como recepcionista de hotel, aprendeu a atender bem, organizar muitas demandas ao mesmo tempo e resolver urgências. Como auxiliar administrativa em um escritório de contabilidade, cuidou de documentos, prazos e detalhes. Hoje é tecnóloga em Comércio Exterior e atua como analista da área, acompanhando processos, prazos e a comunicação entre todos os envolvidos em cada operação.</p>
+        <p>É essa bagagem que sustenta o Remote Studio. Aqui, você não contrata uma estrutura impessoal: contrata uma profissional experiente, focada no seu negócio e responsável pelos bastidores dele, com um atendimento que tem cuidado e personalidade.</p>
       </div>
     </div>
   </section>
@@ -288,33 +294,34 @@
   <section class="band dark" id="sigilo">
     <div class="wrap">
       <div class="head">
+        <p class="kicker">Segurança</p>
         <h2>Sigilo e segurança dos seus dados</h2>
-        <p class="lead">O sigilo faz parte do meu trabalho desde o primeiro dia.</p>
+        <p class="lead">O sigilo faz parte do trabalho desde o primeiro dia.</p>
       </div>
       <ul class="safe">
         <li>
           <h3>Contrato com confidencialidade</h3>
-          <p>Todo cliente assina contrato de prestação de serviços com cláusula de confidencialidade. Se você preferir, assino também um termo de confidencialidade separado (NDA).</p>
+          <p>Todo cliente assina contrato de prestação de serviços com cláusula de confidencialidade. Se você preferir, também é assinado um termo de confidencialidade separado (NDA).</p>
         </li>
         <li>
           <h3>Só os acessos necessários</h3>
-          <p>Sempre que a plataforma permite, trabalho com usuário de equipe ou permissão própria, que você pode revogar a qualquer momento. Não peço senha pessoal, senha de banco nem dados de cartão.</p>
+          <p>Sempre que a plataforma permite, o trabalho é feito com usuário de equipe ou permissão própria, que você pode revogar a qualquer momento. Senha pessoal, senha de banco e dados de cartão nunca são pedidos.</p>
         </li>
         <li>
           <h3>Senhas protegidas</h3>
-          <p>Quando é preciso compartilhar uma senha, uso um gerenciador de senhas, nunca WhatsApp, e-mail ou print. Meus dispositivos têm senha, autenticação em dois fatores e bloqueio automático de tela.</p>
+          <p>Quando é preciso compartilhar uma senha, isso é feito por um gerenciador de senhas, nunca por WhatsApp, e-mail ou print. Os dispositivos de trabalho têm senha, autenticação em dois fatores e bloqueio automático de tela.</p>
         </li>
         <li>
           <h3>Seus dados servem só ao seu trabalho</h3>
-          <p>Dados de alunos, leads e clientes são usados apenas para executar o que foi contratado. Não copio, não exporto e não uso essas informações para outro cliente ou finalidade.</p>
+          <p>Dados de alunos, leads e clientes são usados apenas para executar o que foi contratado. Nada é copiado, exportado ou usado para outro cliente ou finalidade.</p>
         </li>
         <li>
           <h3>LGPD e GDPR</h3>
-          <p>Trabalho em conformidade com a LGPD e, para clientes de fora do Brasil, respeito também as regras de proteção de dados do seu país, como o GDPR europeu.</p>
+          <p>O trabalho segue a LGPD e, para clientes de fora do Brasil, também as regras de proteção de dados do seu país, como o GDPR europeu.</p>
         </li>
         <li>
           <h3>Nada com terceiros e encerramento limpo</h3>
-          <p>Não repasso tarefas nem acessos sem a sua autorização. No fim do contrato, devolvo ou removo todos os acessos, apago os seus arquivos dos meus dispositivos e confirmo isso por escrito.</p>
+          <p>Tarefas e acessos não são repassados a ninguém sem a sua autorização. No fim do contrato, todos os acessos são devolvidos ou removidos, os seus arquivos são apagados e isso é confirmado por escrito.</p>
         </li>
       </ul>
     </div>
@@ -323,8 +330,9 @@
   <section class="band" id="duvidas">
     <div class="wrap split">
       <div>
+        <p class="kicker">Dúvidas</p>
         <h2>Dúvidas frequentes</h2>
-        <p class="lead">Não achou a sua pergunta? Me chama no WhatsApp.</p>
+        <p class="lead">Não achou a sua pergunta? Envie pelo WhatsApp.</p>
         <a class="btn ghost" href="#contato" data-wa="Olá, Raquel! Vim pelo site e tenho uma dúvida."><svg class="ico"><use href="#i-chat"/></svg>Tirar uma dúvida</a>
       </div>
       <div class="faq">
@@ -334,7 +342,7 @@
         </details>
         <details>
           <summary>Como eu peço as tarefas e em quanto tempo recebo retorno?</summary>
-          <p>Pelo canal que combinarmos: WhatsApp, e-mail ou planilha. As tarefas entram numa fila por prioridade, e as de rotina têm retorno em até 1 dia útil. Urgências de verdade precisam ser combinadas antes.</p>
+          <p>Pelo canal que for combinado: WhatsApp, e-mail ou planilha. As tarefas entram numa fila por prioridade, e as de rotina têm retorno em até 1 dia útil. Urgências de verdade precisam ser combinadas antes.</p>
         </details>
         <details>
           <summary>Posso usar todas as horas de uma vez?</summary>
@@ -342,27 +350,27 @@
         </details>
         <details>
           <summary>E se sobrarem horas no fim do mês?</summary>
-          <p>Elas não acumulam para o mês seguinte: o pacote é uma reserva da minha capacidade naquele mês, não um banco de horas. Por volta do dia 20, eu aviso se ainda há horas sobrando e sugiro o que pode ser adiantado, como organizar arquivos, atualizar planilhas, revisar processos ou preparar o mês seguinte. Se a hora não foi usada por falha minha, como uma entrega que eu atrasei ou cancelei, eu compenso.</p>
+          <p>Elas não acumulam para o mês seguinte: o pacote é uma reserva de capacidade naquele mês, não um banco de horas. Por volta do dia 20, você recebe um aviso se ainda houver horas sobrando, com sugestões do que pode ser adiantado, como organizar arquivos, atualizar planilhas, revisar processos ou preparar o mês seguinte. Se a hora não foi usada por falha do Remote Studio, como uma entrega atrasada ou cancelada, ela é compensada.</p>
         </details>
         <details>
           <summary>E se eu precisar de mais horas?</summary>
           <p>Horas extras só com a sua aprovação prévia. Se a demanda passar do pacote todo mês, o ideal é subir de pacote.</p>
         </details>
         <details>
-          <summary>Você atende à noite e no fim de semana?</summary>
+          <summary>Tem atendimento à noite e no fim de semana?</summary>
           <p>Mensagens que chegam à noite, no fim de semana ou em feriados são respondidas no próximo dia útil. Suporte em fim de semana só no Premium, em lançamentos, e combinado com antecedência.</p>
         </details>
         <details>
           <summary>Quanto custa?</summary>
-          <p>Depende do pacote. Eu envio os valores na nossa conversa inicial, junto com a indicação do pacote que faz mais sentido para a sua rotina.</p>
+          <p>Depende do pacote. Os valores são enviados na conversa inicial, junto com a indicação do pacote que faz mais sentido para a sua rotina.</p>
         </details>
         <details>
           <summary>Como é feito o pagamento?</summary>
           <p>Por Pix ou PayPal.</p>
         </details>
         <details>
-          <summary>Você atende clientes fora do Brasil?</summary>
-          <p>Sim. Atendo clientes nos Estados Unidos, no Canadá e em Portugal, em português, inglês ou tagalo. Meu horário segue o de Brasília, e a seção Como funciona mostra esse horário no seu fuso.</p>
+          <summary>O Remote Studio atende clientes fora do Brasil?</summary>
+          <p>Sim. O atendimento inclui clientes nos Estados Unidos, no Canadá e em Portugal, em português, inglês ou tagalo. O horário segue o de Brasília, e a seção Como funciona mostra esse horário no seu fuso.</p>
         </details>
       </div>
     </div>
@@ -370,10 +378,11 @@
 
   <section class="band cta" id="contato">
     <div class="wrap">
+      <p class="kicker">Contato</p>
       <h2>Vamos tirar a operação das suas costas?</h2>
-      <p>Me conta como está a sua rotina hoje e eu te mostro como posso ajudar.</p>
+      <p>Conte como está a sua rotina hoje e receba a indicação do pacote certo para o seu negócio.</p>
       <div class="actions">
-        <a class="btn light" href="#contato" data-wa><svg class="ico"><use href="#i-chat"/></svg>Chamar no WhatsApp</a>
+        <a class="btn primary" href="#contato" data-wa><svg class="ico"><use href="#i-chat"/></svg>Chamar no WhatsApp</a>
         <a class="btn line" href="#contato" data-cal><svg class="ico"><use href="#i-cal"/></svg>Agendar uma conversa</a>
       </div>
       <p class="ig"><a href="#contato" data-ig><svg class="ico"><use href="#i-ig"/></svg>Siga no Instagram</a></p>
@@ -385,8 +394,8 @@
 <footer class="band foot">
   <div class="wrap foot-grid">
     <div>
-      <a class="brand" href="#inicio"><span>Remote Studio</span><small>by Raquel</small></a>
-      <p>Assistente virtual para infoprodutores e pequenos negócios.</p>
+      <a class="brand" href="#inicio"><img class="mark" src="assets/favicon.svg" alt="" width="34" height="34"><span class="word">Remote Studio</span></a>
+      <p>Assistência virtual para infoprodutores e pequenas empresas.</p>
     </div>
     <div>
       <h3>Contato</h3>
@@ -402,7 +411,7 @@
       <p><a href="en/index.html" hreflang="en" lang="en">English version</a></p>
     </div>
   </div>
-  <p class="copy">© <span id="ano">2026</span> Remote Studio by Raquel</p>
+  <p class="copy">© <span id="ano">2026</span> Remote Studio</p>
 </footer>
 
 <a class="float-wa" href="#contato" data-wa aria-label="Chamar no WhatsApp"><svg class="ico"><use href="#i-chat"/></svg></a>
