@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Remote Studio | Assistência virtual</title>
-<meta name="description" content="Assistência virtual para infoprodutores e pequenas empresas: gestão de agenda, atendimento no WhatsApp, e-mails, planilhas e processos. Atendimento em português, inglês e tagalo.">
-<meta name="theme-color" content="#ffffff">
+<title>Remote Studio | Assistência virtual para empresas</title>
+<meta name="description" content="Assistente virtual para empresários e executivos: gestão de agenda, e-mails, atendimento ao cliente no WhatsApp, follow-up, planilhas e processos, com contrato de confidencialidade e relatório de horas.">
+<meta name="theme-color" content="#070d18">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Remote Studio | Assistência virtual">
-<meta property="og:description" content="Você cria e vende. O Remote Studio cuida dos bastidores: agenda, atendimento no WhatsApp e a operação do dia a dia.">
+<meta property="og:title" content="Remote Studio | Assistência virtual para empresas">
+<meta property="og:description" content="Sua empresa organizada. Seu tempo de volta. Suporte administrativo remoto com contrato de confidencialidade e relatório de horas.">
 <!-- Quando o domínio estiver pronto, descomente e troque SEU-DOMINIO:
 <link rel="canonical" href="https://SEU-DOMINIO/">
 <link rel="alternate" hreflang="pt-BR" href="https://SEU-DOMINIO/">
@@ -19,14 +19,15 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Instrument+Serif&display=swap">
 <link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.RS_OK)document.documentElement.classList.remove('js')},3000)</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "name": "Remote Studio",
-  "description": "Assistência virtual para infoprodutores e pequenas empresas: agenda, atendimento no WhatsApp, e-mails, planilhas e processos.",
+  "description": "Assistência virtual para empresas: agenda, e-mails, atendimento ao cliente no WhatsApp, follow-up, planilhas e processos.",
   "areaServed": ["BR", "US", "CA", "PT"],
   "availableLanguage": ["Portuguese", "English", "Tagalog"],
   "openingHours": "Mo-Fr 09:00-18:00",
@@ -40,115 +41,221 @@
   <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
   <symbol id="i-ig" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8.3-8 9-4.8-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M10.8 12.2L20 3M16 7l3 3M14 9l2 2"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-exit" viewBox="0 0 24 24"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 17l5-5-5-5M15 12H3"/></symbol>
+  <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20M8 7h4M8 11h4M8 15h4"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></symbol>
+  <symbol id="i-lang" viewBox="0 0 24 24"><path d="M4 5h8M8 3v2M10 5c-.5 4-3 7-6 8.5M6 9c1 2 3 3.5 5.5 4"/><path d="M13 21l4-9 4 9M14.5 18h5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5z"/><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-flow" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M6.5 10v4a2 2 0 0 0 2 2H14"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+  <symbol id="i-tools" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></symbol>
+  <symbol id="i-grad" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></symbol>
 </svg>
 
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="top">
+<header class="top" id="top">
   <div class="bar">
     <!-- O "RS" é provisório. Quando chegar o logo original, troque o <a class="brand"> inteiro por:
          <a class="brand" href="#inicio"><img src="assets/logo.svg" alt="Remote Studio" width="190" height="40"></a> -->
-    <a class="brand" href="#inicio"><img class="mark" src="assets/favicon.svg" alt="" width="34" height="34"><span class="word">Remote Studio</span></a>
+    <a class="brand" href="#inicio"><img class="mark" src="assets/favicon.svg" alt="" width="36" height="36"><span class="word">Remote Studio</span></a>
     <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
       <svg class="ico"><use href="#i-menu"/></svg>Menu
     </button>
     <nav class="nav" id="nav" aria-label="Principal">
       <a href="#servicos">Serviços</a>
-      <a href="#pacotes">Pacotes</a>
       <a href="#como-funciona">Como funciona</a>
+      <a href="#pacotes">Pacotes</a>
       <a href="#sobre">Sobre</a>
       <a href="#duvidas">Dúvidas</a>
       <a class="lang" href="en/index.html" hreflang="en" lang="en" title="English version">EN</a>
-      <a class="btn primary sm" href="#contato" data-wa="Olá, Raquel! Vim pelo site e gostaria de receber uma proposta do Remote Studio.">Solicitar proposta</a>
+      <a class="btn btn-gold sm" href="#contato" data-wa="Olá, Raquel! Vim pelo site e gostaria de receber uma proposta do Remote Studio.">Solicitar proposta</a>
     </nav>
   </div>
 </header>
 
 <main id="conteudo">
 
-  <section class="band hero" id="inicio">
+  <section class="hero" id="inicio">
+    <div class="fx" aria-hidden="true"><div class="fx-aurora"></div><div class="fx-grid"></div><div class="fx-noise"></div></div>
     <div class="wrap">
       <div class="hero-grid">
-        <div>
-          <p class="kicker">Assistência virtual para infoprodutores e pequenas empresas</p>
-          <h1>Você cria e vende. O Remote Studio cuida dos bastidores.</h1>
-          <p class="lead">Gestão de agenda, atendimento no WhatsApp e a operação do dia a dia, com processo definido e horas registradas, para você não perder cliente por desorganização.</p>
+        <div data-reveal>
+          <p class="badge"><span class="dot"></span>Assistência administrativa remota para empresas</p>
+          <h1>Sua empresa organizada. <span class="serif gold-txt">Seu tempo de volta.</span></h1>
+          <p class="lead">Suporte administrativo para empresários e executivos: agenda, e-mails, atendimento ao cliente, follow-up, planilhas e processos. Com contrato de confidencialidade, prazos claros e relatório de horas.</p>
           <div class="actions">
-            <a class="btn primary" href="#contato" data-wa><svg class="ico"><use href="#i-chat"/></svg>Chamar no WhatsApp</a>
-            <a class="btn ghost" href="#contato" data-cal><svg class="ico"><use href="#i-cal"/></svg>Agendar uma conversa</a>
+            <a class="btn btn-gold" href="#contato" data-wa="Olá, Raquel! Vim pelo site e gostaria de receber uma proposta do Remote Studio.">Solicitar proposta<svg class="ico arr"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-glass" href="#contato" data-cal><svg class="ico"><use href="#i-cal"/></svg>Agendar uma conversa</a>
+          </div>
+          <ul class="trust">
+            <li><svg class="ico"><use href="#i-doc"/></svg>Contrato com cláusula de sigilo</li>
+            <li><svg class="ico"><use href="#i-shield"/></svg>LGPD e GDPR</li>
+            <li><svg class="ico"><use href="#i-clock"/></svg>Relatório de horas</li>
+          </ul>
+        </div>
+
+        <div class="stage" aria-hidden="true" data-reveal style="--d:.15s">
+          <div class="ui ui-agenda">
+            <div class="ui-head"><span class="ui-title">Agenda de hoje</span><span class="ui-chip">4 compromissos</span></div>
+            <ul class="ui-rows">
+              <li><span class="ui-time">09:00</span><span class="ui-name">Reunião com fornecedor</span><span class="pill ok">Confirmado</span></li>
+              <li><span class="ui-time">11:30</span><span class="ui-name">Call com novo cliente</span><span class="pill gold">Lembrete enviado</span></li>
+              <li><span class="ui-time">15:00</span><span class="ui-name">Revisão de propostas</span><span class="pill blue">Em andamento</span></li>
+              <li><span class="ui-time">17:30</span><span class="ui-name">Follow-up com leads</span><span class="pill">Agendado</span></li>
+            </ul>
+          </div>
+          <div class="ui ui-report">
+            <div class="ui-head"><span class="ui-title">Relatório semanal</span><span class="ui-chip">Business</span></div>
+            <p class="ui-label"><span>Horas utilizadas</span><b>32h de 40h</b></p>
+            <div class="bar-track"><div class="bar-fill"></div></div>
+            <div class="ui-mini">
+              <div><strong>47</strong><span>tarefas concluídas</span></div>
+              <div><strong>18</strong><span>follow-ups enviados</span></div>
+            </div>
+          </div>
+          <div class="ui ui-toast">
+            <span class="tick"><svg class="ico"><use href="#i-check"/></svg></span>
+            <span><b>Proposta enviada ao cliente</b><small>agora mesmo</small></span>
           </div>
         </div>
-        <div class="art">
-          <img src="assets/hero.svg" width="600" height="500" alt="Ilustração de um painel de trabalho: agenda da semana organizada, controle das horas do mês, lista de tarefas concluídas e uma mensagem respondida.">
+      </div>
+    </div>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <ul>
+          <li>Gestão de agenda</li>
+          <li>Atendimento no WhatsApp</li>
+          <li>Follow-up com clientes e leads</li>
+          <li>Organização de e-mails</li>
+          <li>Emissão de documentos</li>
+          <li>Relatórios administrativos</li>
+          <li>Controle de tarefas</li>
+          <li>Atualização de planilhas</li>
+          <li>Documentação de processos</li>
+          <li>Reservas de viagens e hotéis</li>
+        </ul>
+        <ul>
+          <li>Gestão de agenda</li>
+          <li>Atendimento no WhatsApp</li>
+          <li>Follow-up com clientes e leads</li>
+          <li>Organização de e-mails</li>
+          <li>Emissão de documentos</li>
+          <li>Relatórios administrativos</li>
+          <li>Controle de tarefas</li>
+          <li>Atualização de planilhas</li>
+          <li>Documentação de processos</li>
+          <li>Reservas de viagens e hotéis</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec dark alt stats" aria-label="Números">
+    <div class="wrap">
+      <ul class="stat-grid" data-stagger>
+        <li><p class="stat-num"><b data-count="17">17</b><small>anos</small></p><p>de experiência em rotinas administrativas</p></li>
+        <li><p class="stat-num"><b data-count="1">1</b><small>dia útil</small></p><p>de prazo de retorno nas tarefas de rotina</p></li>
+        <li><p class="stat-num"><b data-count="3">3</b><small>idiomas</small></p><p>de atendimento: português, inglês e tagalo</p></li>
+        <li><p class="stat-num"><b data-count="100" data-suffix="%">100%</b><small>sob contrato</small></p><p>todo trabalho começa com cláusula de confidencialidade</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec ivory" id="para-quem">
+    <div class="wrap who-grid">
+      <div class="head" data-reveal>
+        <p class="eyebrow">Para quem</p>
+        <h2>Para quem <span class="serif">comanda</span> o negócio</h2>
+        <p class="lead">Atendimento em português, inglês e tagalo, para empresas no Brasil, nos Estados Unidos, no Canadá e em Portugal.</p>
+      </div>
+      <ul class="segs" data-stagger>
+        <li><span class="icon-box"><svg class="ico"><use href="#i-building"/></svg></span>Empresários e donos de pequenas empresas</li>
+        <li><span class="icon-box"><svg class="ico"><use href="#i-brief"/></svg></span>Executivos e altos cargos</li>
+        <li><span class="icon-box"><svg class="ico"><use href="#i-compass"/></svg></span>Coaches e mentores</li>
+        <li><span class="icon-box"><svg class="ico"><use href="#i-lang"/></svg></span>Professores de idiomas</li>
+        <li><span class="icon-box"><svg class="ico"><use href="#i-pulse"/></svg></span>Profissionais da saúde que vendem cursos</li>
+        <li><span class="icon-box"><svg class="ico"><use href="#i-book"/></svg></span>Especialistas em concursos</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec white" id="desafios">
+    <div class="wrap">
+      <div class="head-row">
+        <div class="head" data-reveal>
+          <p class="eyebrow">Antes e depois</p>
+          <h2>Da rotina travada a uma operação <span class="serif">sob controle</span>.</h2>
+          <p class="lead">Se algum destes pontos é a sua realidade, o problema não é falta de esforço. É falta de estrutura.</p>
         </div>
+        <a class="btn btn-dark" href="#contato" data-wa="Olá, Raquel! Vim pelo site e quero organizar a rotina da minha empresa." data-reveal>Quero resolver isso<svg class="ico arr"><use href="#i-arrow"/></svg></a>
       </div>
-      <ul class="kpis">
-        <li><strong>17 anos</strong><span>de experiência administrativa</span></li>
-        <li><strong>3 idiomas</strong><span>português, inglês e tagalo</span></li>
-        <li><strong>4 países</strong><span>Brasil, Estados Unidos, Canadá e Portugal</span></li>
-        <li><strong>1 dia útil</strong><span>de prazo de retorno nas tarefas de rotina</span></li>
-      </ul>
+      <div class="cmp" data-reveal>
+        <div class="hd l">Hoje</div>
+        <div class="hd r">Com o Remote Studio</div>
+        <div class="l"><svg class="ico"><use href="#i-x"/></svg><p><strong>Mensagens sem resposta</strong><span>WhatsApp, direct e e-mail acumulam, os leads esfriam e a venda se perde.</span></p></div>
+        <div class="r"><svg class="ico"><use href="#i-check"/></svg><p>Atendimento no WhatsApp e retorno dentro do horário combinado.</p></div>
+        <div class="l"><svg class="ico"><use href="#i-x"/></svg><p><strong>Nenhum follow-up</strong><span>O cliente demonstra interesse, mas ninguém retoma o contato e a oportunidade se perde.</span></p></div>
+        <div class="r"><svg class="ico"><use href="#i-check"/></svg><p>Follow-up com clientes e leads, sem deixar oportunidade esfriar.</p></div>
+        <div class="l"><svg class="ico"><use href="#i-x"/></svg><p><strong>Agenda desorganizada</strong><span>Reuniões esquecidas, horários em conflito e clientes que faltam porque não receberam confirmação nem lembrete.</span></p></div>
+        <div class="r"><svg class="ico"><use href="#i-check"/></svg><p>Agenda gerida, com confirmações e lembretes enviados.</p></div>
+        <div class="l"><svg class="ico"><use href="#i-x"/></svg><p><strong>E-mails parados</strong><span>Propostas, contratos e assuntos importantes esquecidos na caixa de entrada.</span></p></div>
+        <div class="r"><svg class="ico"><use href="#i-check"/></svg><p>Caixa de entrada organizada e priorizada.</p></div>
+        <div class="l"><svg class="ico"><use href="#i-x"/></svg><p><strong>Atendimento sobrecarregado</strong><span>Dúvidas repetidas de clientes e alunos tomam o dia, as respostas demoram e isso vira insatisfação, cancelamento e pedido de reembolso.</span></p></div>
+        <div class="r"><svg class="ico"><use href="#i-check"/></svg><p>Dúvidas frequentes respondidas, com você acionado só quando precisa.</p></div>
+        <div class="l"><svg class="ico"><use href="#i-x"/></svg><p><strong>Arquivos espalhados</strong><span>Links, documentos, planilhas e materiais perdidos entre WhatsApp, e-mail e Drive.</span></p></div>
+        <div class="r"><svg class="ico"><use href="#i-check"/></svg><p>Arquivos e informações organizados em um só lugar.</p></div>
+        <div class="l"><svg class="ico"><use href="#i-x"/></svg><p><strong>Picos de demanda sem controle</strong><span>Em lançamentos, eventos e fechamentos, tarefas, prazos, equipe e atendimento ficam todos na sua cabeça.</span></p></div>
+        <div class="r"><svg class="ico"><use href="#i-check"/></svg><p>Tarefas e prazos coordenados, com suporte extra no Premium.</p></div>
+        <div class="l"><svg class="ico"><use href="#i-x"/></svg><p><strong>Operação sem processo</strong><span>Tudo depende de você, nada está documentado e você não consegue delegar, descansar ou tirar folga sem o negócio travar.</span></p></div>
+        <div class="r"><svg class="ico"><use href="#i-check"/></svg><p>Processos documentados, para delegar e tirar folga com tranquilidade.</p></div>
+        <div class="l"><svg class="ico"><use href="#i-x"/></svg><p><strong>Sem tempo para crescer</strong><span>Em vez de vender, liderar e planejar, você passa o dia apagando incêndio.</span></p></div>
+        <div class="r last"><svg class="ico"><use href="#i-check"/></svg><p>Seu tempo de volta para vender, liderar e planejar.</p></div>
+      </div>
     </div>
   </section>
 
-  <section class="band who" aria-labelledby="quem">
+  <section class="sec dark" id="servicos">
     <div class="wrap">
-      <div>
-        <p class="kicker">Clientes</p>
-        <h2 id="quem">Perfis atendidos</h2>
-        <p>Atendimento a clientes no Brasil, nos Estados Unidos, no Canadá e em Portugal.</p>
-      </div>
-      <ul class="segs">
-        <li>Empresários e donos de pequenas empresas</li>
-        <li>Executivos e altos cargos</li>
-        <li>Coaches e mentores</li>
-        <li>Professores de idiomas</li>
-        <li>Profissionais da saúde que vendem cursos</li>
-        <li>Especialistas em concursos</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="band" id="problemas">
-    <div class="wrap split">
-      <div>
-        <p class="kicker">Desafios</p>
-        <h2>Os problemas que uma assistente virtual resolve</h2>
-        <p class="lead">São os motivos mais comuns para contratar uma assistente virtual. E todos têm solução.</p>
-        <a class="btn primary" href="#contato" data-wa="Olá, Raquel! Vim pelo site e quero organizar a minha rotina."><svg class="ico"><use href="#i-chat"/></svg>Quero organizar minha rotina</a>
-      </div>
-      <ul class="probs">
-        <li><strong>WhatsApp e direct lotados</strong><span>As mensagens acumulam, os leads ficam sem resposta, esfriam e a venda se perde.</span></li>
-        <li><strong>Nenhum follow-up</strong><span>A pessoa demonstra interesse, mas ninguém retoma o contato depois.</span></li>
-        <li><strong>Agenda desorganizada</strong><span>Reuniões e mentorias esquecidas, horários em conflito e alunos que faltam porque não receberam confirmação nem lembrete.</span></li>
-        <li><strong>E-mails parados</strong><span>Propostas, contratos e assuntos importantes esquecidos na caixa de entrada.</span></li>
-        <li><strong>Suporte aos alunos sobrecarregado</strong><span>Dúvidas repetidas tomam o dia, as respostas demoram e isso vira insatisfação, cancelamento e pedido de reembolso.</span></li>
-        <li><strong>Arquivos espalhados</strong><span>Links, documentos, planilhas e materiais perdidos entre WhatsApp, e-mail e Drive.</span></li>
-        <li><strong>Lançamentos caóticos</strong><span>Tarefas, prazos, equipe e atendimento ficam todos na sua cabeça, principalmente na abertura e no fechamento das vagas.</span></li>
-        <li><strong>Operação sem processo</strong><span>Tudo depende de você, nada está documentado e você não consegue delegar, descansar ou tirar folga sem o negócio travar.</span></li>
-        <li><strong>Sem tempo para crescer</strong><span>Em vez de criar conteúdo, gravar aulas e vender, você passa o dia apagando incêndio.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="band dark" id="servicos">
-    <div class="wrap">
-      <div class="head">
-        <p class="kicker">Serviços</p>
-        <h2>Suporte administrativo completo para o seu negócio</h2>
+      <div class="head" data-reveal>
+        <p class="eyebrow">Serviços</p>
+        <h2>Suporte administrativo <span class="serif gold-txt">completo</span> para a sua empresa</h2>
         <p class="lead">O foco são as tarefas administrativas: tudo o que mantém o seu negócio funcionando, mas não precisa ser feito por você.</p>
       </div>
-      <div class="svc">
-        <article>
-          <h3>Agenda e clientes</h3>
-          <ul class="ticks">
-            <li>Gestão de agenda</li>
-            <li>Agendamento de clientes, com confirmações e lembretes</li>
-            <li>Atendimento ao cliente pelo WhatsApp</li>
-            <li>Follow-up com clientes e leads</li>
-          </ul>
+      <div class="bento" data-stagger>
+        <article class="card-d spot span-2 svc-feature">
+          <div>
+            <span class="icon-gold"><svg class="ico"><use href="#i-cal"/></svg></span>
+            <h3>Agenda e clientes</h3>
+            <ul class="ticks">
+              <li>Gestão de agenda</li>
+              <li>Agendamento de clientes, com confirmações e lembretes</li>
+              <li>Atendimento ao cliente pelo WhatsApp</li>
+              <li>Follow-up com clientes e leads</li>
+            </ul>
+          </div>
+          <div class="chat" aria-hidden="true">
+            <p class="msg">Consigo remarcar a reunião para quinta?<small>10:42</small></p>
+            <p class="msg out">Claro! Quinta às 10h está confirmado. O convite já foi enviado.<small>10:44</small></p>
+            <p class="msg">Perfeito, obrigado!<small>10:45</small></p>
+          </div>
         </article>
-        <article>
+        <article class="card-d spot">
+          <span class="icon-gold"><svg class="ico"><use href="#i-mail"/></svg></span>
           <h3>E-mails e documentos</h3>
           <ul class="ticks">
             <li>Organização de e-mails</li>
@@ -156,7 +263,8 @@
             <li>Relatórios administrativos</li>
           </ul>
         </article>
-        <article>
+        <article class="card-d spot">
+          <span class="icon-gold"><svg class="ico"><use href="#i-flow"/></svg></span>
           <h3>Organização e processos</h3>
           <ul class="ticks">
             <li>Controle de tarefas</li>
@@ -164,110 +272,63 @@
             <li>Organização e documentação de processos</li>
           </ul>
         </article>
-        <article>
+        <article class="card-d spot">
+          <span class="icon-gold"><svg class="ico"><use href="#i-spark"/></svg></span>
           <h3>Apoio extra</h3>
           <ul class="ticks">
             <li>Reservas de viagens e hotéis</li>
             <li>Apoio em redes sociais</li>
           </ul>
         </article>
-      </div>
-      <div class="tools">
-        <p>Ferramentas utilizadas:</p>
-        <ul>
-          <li>Google Workspace (Gmail, Agenda, Drive)</li>
-          <li>Outlook e Microsoft 365</li>
-          <li>Notion</li>
-          <li>Trello</li>
-          <li>Canva</li>
-          <li>CRM para WhatsApp</li>
-        </ul>
+        <article class="card-d spot">
+          <span class="icon-gold"><svg class="ico"><use href="#i-tools"/></svg></span>
+          <h3>Ferramentas</h3>
+          <ul class="chips">
+            <li>Google Workspace</li>
+            <li>Outlook e Microsoft 365</li>
+            <li>Notion</li>
+            <li>Trello</li>
+            <li>Canva</li>
+            <li>CRM para WhatsApp</li>
+          </ul>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="band" id="pacotes">
+  <section class="sec ivory" id="como-funciona">
     <div class="wrap">
-      <div class="head">
-        <p class="kicker">Pacotes</p>
-        <h2>Pacotes mensais de horas</h2>
-        <p class="lead">Você reserva uma capacidade mensal de horas para o seu negócio e usa conforme a demanda, com tudo registrado. Todos os pacotes incluem os serviços acima.</p>
-      </div>
-      <div class="plans">
-        <article class="plan">
-          <h3>Start</h3>
-          <p class="hours"><strong>20h</strong>por mês</p>
-          <p class="for">Para começar a delegar.</p>
-          <ul class="ticks">
-            <li>Cerca de 5h por semana</li>
-            <li>Relatório de horas no fechamento do mês</li>
-          </ul>
-          <a class="btn ghost" href="#contato" data-wa="Olá, Raquel! Vim pelo site e quero saber o valor do pacote Start (20h por mês).">Quero saber o valor</a>
-        </article>
-        <article class="plan">
-          <h3>Business</h3>
-          <p class="hours"><strong>40h</strong>por mês</p>
-          <p class="for">Para tirar a rotina das suas costas.</p>
-          <ul class="ticks">
-            <li>Cerca de 10h por semana</li>
-            <li>Relatório semanal de horas</li>
-            <li>Gestão de viagens como adicional avulso</li>
-          </ul>
-          <a class="btn ghost" href="#contato" data-wa="Olá, Raquel! Vim pelo site e quero saber o valor do pacote Business (40h por mês).">Quero saber o valor</a>
-        </article>
-        <article class="plan">
-          <h3>Premium</h3>
-          <p class="hours"><strong>60h</strong>por mês</p>
-          <p class="for">Para lançamentos e operações maiores.</p>
-          <ul class="ticks">
-            <li>Cerca de 15h por semana</li>
-            <li>Relatório semanal de horas</li>
-            <li>Gestão de viagens inclusa</li>
-            <li>Suporte no fim de semana em lançamentos, combinado com antecedência</li>
-          </ul>
-          <a class="btn ghost" href="#contato" data-wa="Olá, Raquel! Vim pelo site e quero saber o valor do pacote Premium (60h por mês).">Quero saber o valor</a>
-        </article>
-      </div>
-      <article class="plan sprint">
-        <div>
-          <h3>Sprint de Organização</h3>
-          <p class="hours"><strong>10h</strong>avulso</p>
-        </div>
-        <p>Um projeto pontual, sem mensalidade, para colocar a casa em ordem: arquivos, planilhas e processos organizados de uma vez.</p>
-        <a class="btn primary" href="#contato" data-wa="Olá, Raquel! Vim pelo site e quero saber o valor do Sprint de Organização (10h).">Quero saber o valor</a>
-      </article>
-      <p class="note">Os valores de cada pacote são enviados na conversa inicial.</p>
-    </div>
-  </section>
-
-  <section class="band soft" id="como-funciona">
-    <div class="wrap">
-      <div class="head">
-        <p class="kicker">Processo</p>
-        <h2>Como funciona na prática</h2>
+      <div class="head" data-reveal>
+        <p class="eyebrow">Processo</p>
+        <h2>Como funciona <span class="serif">na prática</span></h2>
         <p class="lead">Combinados claros desde o primeiro dia, para você saber exatamente onde estão as suas horas.</p>
       </div>
-      <ol class="steps">
+      <ol class="tl" data-stagger>
         <li>
+          <span class="num">1</span>
           <h3>Conversa inicial</h3>
           <p>Você chama no WhatsApp ou agenda uma conversa, apresenta a sua rotina e recebe a indicação do pacote certo.</p>
         </li>
         <li>
+          <span class="num">2</span>
           <h3>Contrato e acessos</h3>
           <p>O contrato é assinado com cláusula de confidencialidade, e você libera apenas os acessos necessários.</p>
         </li>
         <li>
+          <span class="num">3</span>
           <h3>Pedidos por um canal só</h3>
           <p>Você envia as tarefas por WhatsApp, e-mail ou planilha, e elas entram numa fila por prioridade.</p>
         </li>
         <li>
+          <span class="num">4</span>
           <h3>Relatório de horas</h3>
           <p>Você recebe o resumo das horas trabalhadas: semanal no Business e no Premium, mensal no Start.</p>
         </li>
       </ol>
-      <div class="clock">
-        <h3>Horário de atendimento</h3>
+      <div class="clock" data-reveal>
+        <span class="icon-box"><svg class="ico"><use href="#i-clock"/></svg></span>
         <div>
+          <h3>Horário de atendimento</h3>
           <p><strong>Segunda a sexta, das 9h às 18h</strong>, horário de Brasília (GMT-3).</p>
           <p>O atendimento é assíncrono, não um plantão em tempo real, e as reuniões são agendadas dentro desse horário.</p>
           <p class="tz" id="tz" data-label="No seu fuso horário, isso equivale a" hidden></p>
@@ -276,50 +337,122 @@
     </div>
   </section>
 
-  <section class="band" id="sobre">
+  <section class="sec dark" id="pacotes">
+    <div class="fx" aria-hidden="true"><div class="fx-grid"></div></div>
+    <div class="wrap">
+      <div class="head center" data-reveal>
+        <p class="eyebrow">Pacotes</p>
+        <h2>Horas reservadas para o <span class="serif gold-txt">seu negócio</span></h2>
+        <p class="lead">Você reserva uma capacidade mensal de horas e usa conforme a demanda, com tudo registrado. Todos os pacotes incluem os serviços acima.</p>
+      </div>
+      <div class="plans" data-stagger>
+        <article class="plan">
+          <div class="plan-top"><h3>Start</h3></div>
+          <p class="hours"><strong>20h</strong><span>por mês</span></p>
+          <p class="for">Para começar a delegar.</p>
+          <ul class="ticks">
+            <li>Cerca de 5h por semana</li>
+            <li>Relatório de horas no fechamento do mês</li>
+          </ul>
+          <a class="btn btn-glass block" href="#contato" data-wa="Olá, Raquel! Vim pelo site e quero saber o valor do pacote Start (20h por mês).">Quero saber o valor</a>
+        </article>
+        <article class="plan featured">
+          <div class="plan-top"><h3>Business</h3><span class="tag">Recomendado</span></div>
+          <p class="hours"><strong>40h</strong><span>por mês</span></p>
+          <p class="for">Para tirar a rotina das suas costas.</p>
+          <ul class="ticks">
+            <li>Cerca de 10h por semana</li>
+            <li>Relatório semanal de horas</li>
+            <li>Gestão de viagens como adicional avulso</li>
+          </ul>
+          <a class="btn btn-gold block" href="#contato" data-wa="Olá, Raquel! Vim pelo site e quero saber o valor do pacote Business (40h por mês).">Quero saber o valor<svg class="ico arr"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="plan">
+          <div class="plan-top"><h3>Premium</h3></div>
+          <p class="hours"><strong>60h</strong><span>por mês</span></p>
+          <p class="for">Para lançamentos e operações maiores.</p>
+          <ul class="ticks">
+            <li>Cerca de 15h por semana</li>
+            <li>Relatório semanal de horas</li>
+            <li>Gestão de viagens inclusa</li>
+            <li>Suporte no fim de semana em lançamentos, combinado com antecedência</li>
+          </ul>
+          <a class="btn btn-glass block" href="#contato" data-wa="Olá, Raquel! Vim pelo site e quero saber o valor do pacote Premium (60h por mês).">Quero saber o valor</a>
+        </article>
+      </div>
+      <article class="sprint" data-reveal>
+        <div>
+          <h3>Sprint de Organização</h3>
+          <p class="hours"><strong>10h</strong><span>avulso</span></p>
+        </div>
+        <p>Um projeto pontual, sem mensalidade, para colocar a casa em ordem: arquivos, planilhas e processos organizados de uma vez.</p>
+        <a class="btn btn-glass" href="#contato" data-wa="Olá, Raquel! Vim pelo site e quero saber o valor do Sprint de Organização (10h).">Quero saber o valor<svg class="ico arr"><use href="#i-arrow"/></svg></a>
+      </article>
+      <p class="note">Os valores de cada pacote são enviados na conversa inicial.</p>
+    </div>
+  </section>
+
+  <section class="sec white" id="sobre">
     <div class="wrap about">
-      <!-- Quando chegarem as fotos, troque o <span> por:
+      <!-- Quando chegarem as fotos, troque o <span class="mono"> por:
            <img src="assets/raquel.jpg" alt="Raquel, fundadora do Remote Studio, trabalhando no notebook" width="800" height="1000"> -->
-      <div class="portrait"><span aria-hidden="true">R</span></div>
-      <div>
-        <p class="kicker">Quem está à frente</p>
-        <h2>Raquel, fundadora do Remote Studio</h2>
+      <figure class="founder" data-reveal>
+        <span class="mono" aria-hidden="true">R</span>
+        <figcaption><b>Raquel</b><span>Fundadora do Remote Studio</span></figcaption>
+      </figure>
+      <div class="about-text" data-reveal style="--d:.1s">
+        <p class="eyebrow">Quem está à frente</p>
+        <h2>17 anos nos <span class="serif">bastidores</span> de outras empresas</h2>
         <p>Raquel começou a trabalhar aos 15 anos, como jovem aprendiz na área administrativa. De lá para cá, são 17 anos de experiência em segmentos bem diferentes.</p>
         <p>Como recepcionista de hotel, aprendeu a atender bem, organizar muitas demandas ao mesmo tempo e resolver urgências. Como auxiliar administrativa em um escritório de contabilidade, cuidou de documentos, prazos e detalhes. Hoje é tecnóloga em Comércio Exterior e atua como analista da área, acompanhando processos, prazos e a comunicação entre todos os envolvidos em cada operação.</p>
-        <p>É essa bagagem que sustenta o Remote Studio. Aqui, você não contrata uma estrutura impessoal: contrata uma profissional experiente, focada no seu negócio e responsável pelos bastidores dele, com um atendimento que tem cuidado e personalidade.</p>
+        <blockquote class="quote">
+          <p>Comigo, o cliente não contrata apenas uma estrutura, e sim uma pessoa experiente, focada no seu negócio e responsável pelos bastidores dele.</p>
+          <cite>Raquel, fundadora do Remote Studio</cite>
+        </blockquote>
+        <ul class="creds">
+          <li><svg class="ico"><use href="#i-grad"/></svg>Tecnóloga em Comércio Exterior</li>
+          <li><svg class="ico"><use href="#i-brief"/></svg>17 anos em rotinas administrativas</li>
+          <li><svg class="ico"><use href="#i-lang"/></svg>Português, inglês e tagalo</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section class="band dark" id="sigilo">
+  <section class="sec dark alt" id="sigilo">
     <div class="wrap">
-      <div class="head">
-        <p class="kicker">Segurança</p>
-        <h2>Sigilo e segurança dos seus dados</h2>
+      <div class="head" data-reveal>
+        <p class="eyebrow">Segurança</p>
+        <h2>Sigilo e segurança <span class="serif gold-txt">dos seus dados</span></h2>
         <p class="lead">O sigilo faz parte do trabalho desde o primeiro dia.</p>
       </div>
-      <ul class="safe">
-        <li>
+      <ul class="sec-grid" data-stagger>
+        <li class="card-d spot">
+          <span class="icon-gold"><svg class="ico"><use href="#i-doc"/></svg></span>
           <h3>Contrato com confidencialidade</h3>
           <p>Todo cliente assina contrato de prestação de serviços com cláusula de confidencialidade. Se você preferir, também é assinado um termo de confidencialidade separado (NDA).</p>
         </li>
-        <li>
+        <li class="card-d spot">
+          <span class="icon-gold"><svg class="ico"><use href="#i-key"/></svg></span>
           <h3>Só os acessos necessários</h3>
           <p>Sempre que a plataforma permite, o trabalho é feito com usuário de equipe ou permissão própria, que você pode revogar a qualquer momento. Senha pessoal, senha de banco e dados de cartão nunca são pedidos.</p>
         </li>
-        <li>
+        <li class="card-d spot">
+          <span class="icon-gold"><svg class="ico"><use href="#i-lock"/></svg></span>
           <h3>Senhas protegidas</h3>
           <p>Quando é preciso compartilhar uma senha, isso é feito por um gerenciador de senhas, nunca por WhatsApp, e-mail ou print. Os dispositivos de trabalho têm senha, autenticação em dois fatores e bloqueio automático de tela.</p>
         </li>
-        <li>
+        <li class="card-d spot">
+          <span class="icon-gold"><svg class="ico"><use href="#i-db"/></svg></span>
           <h3>Seus dados servem só ao seu trabalho</h3>
           <p>Dados de alunos, leads e clientes são usados apenas para executar o que foi contratado. Nada é copiado, exportado ou usado para outro cliente ou finalidade.</p>
         </li>
-        <li>
+        <li class="card-d spot">
+          <span class="icon-gold"><svg class="ico"><use href="#i-globe"/></svg></span>
           <h3>LGPD e GDPR</h3>
           <p>O trabalho segue a LGPD e, para clientes de fora do Brasil, também as regras de proteção de dados do seu país, como o GDPR europeu.</p>
         </li>
-        <li>
+        <li class="card-d spot">
+          <span class="icon-gold"><svg class="ico"><use href="#i-exit"/></svg></span>
           <h3>Nada com terceiros e encerramento limpo</h3>
           <p>Tarefas e acessos não são repassados a ninguém sem a sua autorização. No fim do contrato, todos os acessos são devolvidos ou removidos, os seus arquivos são apagados e isso é confirmado por escrito.</p>
         </li>
@@ -327,15 +460,15 @@
     </div>
   </section>
 
-  <section class="band" id="duvidas">
+  <section class="sec ivory" id="duvidas">
     <div class="wrap split">
-      <div>
-        <p class="kicker">Dúvidas</p>
-        <h2>Dúvidas frequentes</h2>
+      <div class="head" data-reveal>
+        <p class="eyebrow">Dúvidas</p>
+        <h2>Dúvidas <span class="serif">frequentes</span></h2>
         <p class="lead">Não achou a sua pergunta? Envie pelo WhatsApp.</p>
-        <a class="btn ghost" href="#contato" data-wa="Olá, Raquel! Vim pelo site e tenho uma dúvida."><svg class="ico"><use href="#i-chat"/></svg>Tirar uma dúvida</a>
+        <a class="btn btn-line" href="#contato" data-wa="Olá, Raquel! Vim pelo site e tenho uma dúvida."><svg class="ico"><use href="#i-chat"/></svg>Tirar uma dúvida</a>
       </div>
-      <div class="faq">
+      <div class="faq" data-stagger>
         <details>
           <summary>O que faz uma assistente virtual?</summary>
           <p>Ela cuida, a distância, da sua agenda, do atendimento aos seus clientes e da operação por trás do seu negócio, para você focar em criar e vender. Em vez de contratar uma pessoa fixa, você contrata um pacote de horas por mês.</p>
@@ -376,26 +509,30 @@
     </div>
   </section>
 
-  <section class="band cta" id="contato">
-    <div class="wrap">
-      <p class="kicker">Contato</p>
-      <h2>Vamos tirar a operação das suas costas?</h2>
-      <p>Conte como está a sua rotina hoje e receba a indicação do pacote certo para o seu negócio.</p>
+  <section class="sec dark cta" id="contato">
+    <div class="cta-card" data-reveal>
+      <div class="fx" aria-hidden="true"><div class="fx-aurora"></div><div class="fx-noise"></div></div>
+      <p class="eyebrow">Contato</p>
+      <h2>Pronto para <span class="serif gold-txt">delegar</span> a rotina administrativa?</h2>
+      <p class="sub">Conte como funciona a sua operação hoje e receba uma proposta sob medida para a sua empresa.</p>
       <div class="actions">
-        <a class="btn primary" href="#contato" data-wa><svg class="ico"><use href="#i-chat"/></svg>Chamar no WhatsApp</a>
-        <a class="btn line" href="#contato" data-cal><svg class="ico"><use href="#i-cal"/></svg>Agendar uma conversa</a>
+        <a class="btn btn-gold" href="#contato" data-wa="Olá, Raquel! Vim pelo site e gostaria de receber uma proposta do Remote Studio.">Solicitar proposta<svg class="ico arr"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-glass" href="#contato" data-cal><svg class="ico"><use href="#i-cal"/></svg>Agendar uma conversa</a>
       </div>
-      <p class="ig"><a href="#contato" data-ig><svg class="ico"><use href="#i-ig"/></svg>Siga no Instagram</a></p>
+      <div class="cta-meta">
+        <span><svg class="ico"><use href="#i-clock"/></svg>Segunda a sexta, 9h às 18h (Brasília)</span>
+        <a href="#contato" data-ig><svg class="ico"><use href="#i-ig"/></svg>Siga no Instagram</a>
+      </div>
     </div>
   </section>
 
 </main>
 
-<footer class="band foot">
-  <div class="wrap foot-grid">
+<footer class="foot">
+  <div class="foot-grid">
     <div>
-      <a class="brand" href="#inicio"><img class="mark" src="assets/favicon.svg" alt="" width="34" height="34"><span class="word">Remote Studio</span></a>
-      <p>Assistência virtual para infoprodutores e pequenas empresas.</p>
+      <a class="brand" href="#inicio"><img class="mark" src="assets/favicon.svg" alt="" width="36" height="36"><span class="word">Remote Studio</span></a>
+      <p>Assistência administrativa remota para empresas.</p>
     </div>
     <div>
       <h3>Contato</h3>
@@ -407,11 +544,15 @@
     </div>
     <div>
       <h3>Atendimento</h3>
-      <p>Segunda a sexta, 9h às 18h<br>Horário de Brasília (GMT-3)</p>
-      <p><a href="en/index.html" hreflang="en" lang="en">English version</a></p>
+      <ul>
+        <li>Segunda a sexta, 9h às 18h</li>
+        <li>Horário de Brasília (GMT-3)</li>
+        <li><a href="en/index.html" hreflang="en" lang="en">English version</a></li>
+      </ul>
     </div>
   </div>
-  <p class="copy">© <span id="ano">2026</span> Remote Studio</p>
+  <p class="foot-word" aria-hidden="true">Remote Studio</p>
+  <p class="copy"><span>© <span id="ano">2026</span> Remote Studio</span><span>Assistência virtual para empresas</span></p>
 </footer>
 
 <a class="float-wa" href="#contato" data-wa aria-label="Chamar no WhatsApp"><svg class="ico"><use href="#i-chat"/></svg></a>
