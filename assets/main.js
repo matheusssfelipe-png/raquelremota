@@ -2,11 +2,14 @@
   // ======================================================================
   // CONTATOS: troque aqui e todos os botões do site (PT e EN) se atualizam.
   // whatsapp: só números, com DDI e DDD. Ex.: 5511987654321
+  // Campo vazio: os links de Instagram e e-mail somem do site, e
+  // "Agendar uma conversa" abre o WhatsApp no lugar da agenda.
   // ======================================================================
   const CONTATO = {
-    whatsapp: '5500000000000',
-    instagram: 'https://www.instagram.com/',
-    agenda: 'https://calendly.com/'
+    whatsapp: '5513988539009',
+    email: 'monteiroraquelelis@gmail.com',
+    instagram: '', // ainda não informado. Ex.: https://www.instagram.com/remotestudio
+    agenda: ''     // ainda não informado. Ex.: https://calendly.com/remotestudio
   };
 
   window.RS_OK = true;
@@ -16,14 +19,27 @@
     a.target = '_blank';
     a.rel = 'noopener';
   };
+  const sumir = a => (a.closest('li') || a).remove();
+  const linkWa = msg => 'https://wa.me/' + CONTATO.whatsapp + (msg ? '?text=' + encodeURIComponent(msg) : '');
 
   const msgPadrao = document.body.dataset.wa || '';
-  for (const a of document.querySelectorAll('[data-wa]')) {
-    const msg = a.dataset.wa || msgPadrao;
-    abrirFora(a, 'https://wa.me/' + CONTATO.whatsapp + (msg ? '?text=' + encodeURIComponent(msg) : ''));
+  for (const a of document.querySelectorAll('[data-wa]')) abrirFora(a, linkWa(a.dataset.wa || msgPadrao));
+
+  const msgAgenda = document.documentElement.lang.startsWith('pt')
+    ? 'Olá, Raquel! Vim pelo site e gostaria de agendar uma conversa.'
+    : "Hi Raquel! I found the Remote Studio website and I'd like to book a call.";
+  for (const a of document.querySelectorAll('[data-cal]')) abrirFora(a, CONTATO.agenda || linkWa(msgAgenda));
+
+  for (const a of document.querySelectorAll('[data-ig]')) {
+    if (CONTATO.instagram) abrirFora(a, CONTATO.instagram);
+    else sumir(a);
   }
-  for (const a of document.querySelectorAll('[data-cal]')) abrirFora(a, CONTATO.agenda);
-  for (const a of document.querySelectorAll('[data-ig]')) abrirFora(a, CONTATO.instagram);
+  for (const a of document.querySelectorAll('[data-mail]')) {
+    if (!CONTATO.email) { sumir(a); continue; }
+    a.href = 'mailto:' + CONTATO.email;
+    const txt = a.querySelector('.mail-txt');
+    if (txt) txt.textContent = CONTATO.email;
+  }
 
   // Menu no celular
   const btn = document.getElementById('menu-btn');
